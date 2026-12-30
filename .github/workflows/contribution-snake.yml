@@ -1,6 +1,11 @@
 name: Update profile graphics
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/contribution-snake.yml
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
