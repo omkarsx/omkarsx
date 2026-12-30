@@ -1,40 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Omkar Shinde</title>
-  <desc id="desc">Cybersecurity, IoT, and web development</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Omkar Shinde · OmkarX</title>
+  <desc id="desc">A circuit connects a chip to a terminal through three nodes: Learn, Build and Ship. Cybersecurity, IoT, web and electronics.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1020" />
-      <stop offset="55%" stop-color="#121d36" />
-      <stop offset="100%" stop-color="#172d45" />
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#50e3c2" />
-      <stop offset="100%" stop-color="#6ea8ff" />
-    </linearGradient>
-    <radialGradient id="glow" cx="82%" cy="26%" r="65%">
-      <stop offset="0%" stop-color="#4c8dff" stop-opacity=".28" />
-      <stop offset="100%" stop-color="#4c8dff" stop-opacity="0" />
-    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9AA4B2" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
-  <rect width="1200" height="320" rx="26" fill="url(#bg)" />
-  <rect width="1200" height="320" rx="26" fill="url(#glow)" />
-  <g fill="none" stroke="#80aaff" stroke-opacity=".22">
-    <path d="M740 45h95l32 32h91l36-36h145" />
-    <path d="M770 95h72l36 36h122l34-34h95" />
-    <path d="M820 174h79l32-32h100l34 34h95" />
-    <path d="M740 238h116l30-30h81l34 34h145" />
-    <circle cx="740" cy="45" r="4" fill="#50e3c2" />
-    <circle cx="770" cy="95" r="4" fill="#6ea8ff" />
-    <circle cx="820" cy="174" r="4" fill="#50e3c2" />
-    <circle cx="740" cy="238" r="4" fill="#6ea8ff" />
-    <circle cx="1130" cy="41" r="4" fill="#50e3c2" />
-    <circle cx="1129" cy="97" r="4" fill="#6ea8ff" />
-    <circle cx="1160" cy="176" r="4" fill="#50e3c2" />
-    <circle cx="1136" cy="242" r="4" fill="#6ea8ff" />
+  <rect width="1200" height="400" rx="20" fill="#0A0D14"/>
+  <rect width="1200" height="400" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="19" fill="none" stroke="#253248" stroke-width="2"/>
+  <g fill="none" stroke="#2F7BFF" stroke-opacity=".32" stroke-width="2">
+    <path d="M660 34H746L788 76H898L930 44H1160"/>
+    <path d="M700 54H740L782 96H909L941 64H1140"/>
+    <path d="M40 376H432L456 352H540"/>
   </g>
-  <rect x="72" y="62" width="4" height="196" rx="2" fill="url(#accent)" />
-  <text x="104" y="142" fill="#f4f7ff" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="2">OMKAR SHINDE</text>
-  <text x="106" y="184" fill="#b8c7e6" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="4">CYBERSECURITY · IoT · WEB</text>
-  <rect x="104" y="218" width="244" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".16" />
-  <text x="226" y="240" text-anchor="middle" fill="#8cead7" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2">BUILDING USEFUL THINGS</text>
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <text x="48" y="68" fill="#8B5CF6" font-size="34" font-weight="700" letter-spacing="5" filter="url(#glow)">OMKARX</text>
+    <text x="44" y="144" fill="#E6EDF3" font-size="68" font-weight="700" letter-spacing="1">OMKAR SHINDE</text>
+    <text x="48" y="198" fill="#9AA4B2" font-family="Consolas,'Courier New',monospace" font-size="32" font-weight="700" textLength="704" lengthAdjust="spacingAndGlyphs">CYBERSECURITY | IoT | WEB | ELECTRONICS</text>
+    <text x="48" y="326" fill="#E6EDF3" font-size="34">Learn it » Build it » Ship it.</text>
+  </g>
+  <g transform="translate(610 230)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M36 50H84L104 30H174L194 50H264L284 30H354L374 50H444L464 30H500" stroke="#2F7BFF" stroke-width="3"/>
+    <g stroke="#22D3EE" stroke-width="2">
+      <rect x="0" y="29" width="40" height="42" rx="5" fill="#111827"/>
+      <path d="M8 23V29M20 23V29M32 23V29M8 71V77M20 71V77M32 71V77M-6 38H0M-6 50H0M-6 62H0M40 38H46M40 62H46"/>
+      <rect x="500" y="10" width="72" height="42" rx="5" fill="#111827"/>
+      <path d="M512 22L522 31L512 40M530 40H548"/>
+    </g>
+    <g fill="#22D3EE" filter="url(#glow)">
+      <circle cx="174" cy="30" r="5"/>
+      <circle cx="284" cy="30" r="5"/>
+      <circle cx="464" cy="30" r="5"/>
+    </g>
+    <g fill="#9AA4B2" stroke="none" font-family="Consolas,'Courier New',monospace" font-size="32">
+      <text x="128" y="100">Learn</text>
+      <text x="239" y="100">Build</text>
+      <text x="425" y="100">Ship</text>
+    </g>
+  </g>
 </svg>

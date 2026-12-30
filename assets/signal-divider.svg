@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="Signal path through three nodes">
+  <path d="M0 20H410L430 8H500L520 20H580L600 8H670L690 20H750L770 8H840L860 20H1200" fill="none" stroke="#2F7BFF" stroke-width="2"/>
+  <g fill="#22D3EE" stroke="#8B5CF6" stroke-width="2">
+    <circle cx="500" cy="8" r="5"/><circle cx="670" cy="8" r="5"/><circle cx="840" cy="8" r="5"/>
+  </g>
+</svg>

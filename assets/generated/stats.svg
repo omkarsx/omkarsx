@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="Public repository statistics awaiting update">
+  <rect x="1" y="1" width="418" height="118" rx="14" fill="#0A0D14" stroke="#263449"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="20" y="38" font-size="22" font-weight="700" fill="#22D3EE">Public repository statistics</text>
+    <text x="20" y="77" font-size="18" fill="#9AA4B2">Awaiting first Actions update</text>
+  </g>
+</svg>

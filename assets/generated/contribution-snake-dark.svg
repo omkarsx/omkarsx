@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 100" role="img" aria-label="Contribution graph awaiting first update">
+  <rect x="1" y="1" width="618" height="98" rx="14" fill="#0A0D14" stroke="#263449"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="24" y="40" font-size="24" font-weight="700" fill="#22D3EE">Contribution graph</text>
+    <text x="24" y="73" font-size="18" fill="#9AA4B2">Awaiting the first GitHub Actions update</text>
+  </g>
+</svg>
