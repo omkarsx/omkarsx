@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" role="img" aria-label="Public language data awaiting update">
-  <rect x="1" y="1" width="418" height="118" rx="14" fill="#0A0D14" stroke="#263449"/>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="20" y="38" font-size="22" font-weight="700" fill="#22D3EE">Public code by language</text>
-    <text x="20" y="77" font-size="18" fill="#9AA4B2">Awaiting first Actions update</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" role="img" aria-label="Public code by language">
+<rect x="1" y="1" width="418" height="238" rx="14" fill="#0A0D14" stroke="#263449"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#E6EDF3">
+<text x="20" y="34" font-size="22" font-weight="700" fill="#22D3EE">Public code by language</text>
+<rect x="20.00" y="54" width="126.82" height="10" fill="#2F7BFF"/><rect x="146.82" y="54" width="95.50" height="10" fill="#8B5CF6"/><rect x="242.32" y="54" width="92.78" height="10" fill="#22D3EE"/><rect x="335.10" y="54" width="62.28" height="10" fill="#60A5FA"/><rect x="397.38" y="54" width="1.94" height="10" fill="#A78BFA"/><text x="20" y="88" font-size="18" fill="#9AA4B2">JavaScript</text><text x="400" y="88" text-anchor="end" font-size="18" font-weight="600">33.4%</text><text x="20" y="115" font-size="18" fill="#9AA4B2">TypeScript</text><text x="400" y="115" text-anchor="end" font-size="18" font-weight="600">25.1%</text><text x="20" y="142" font-size="18" fill="#9AA4B2">CSS</text><text x="400" y="142" text-anchor="end" font-size="18" font-weight="600">24.4%</text><text x="20" y="169" font-size="18" fill="#9AA4B2">HTML</text><text x="400" y="169" text-anchor="end" font-size="18" font-weight="600">16.4%</text><text x="20" y="196" font-size="18" fill="#9AA4B2">PowerShell</text><text x="400" y="196" text-anchor="end" font-size="18" font-weight="600">0.5%</text><text x="20" y="226" font-size="13" fill="#9AA4B2">Share of public repository code bytes</text>
+</g></svg>
